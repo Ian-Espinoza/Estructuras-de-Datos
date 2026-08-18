@@ -66,6 +66,13 @@ class ListaSimplementeEnlazada:
             actual=actual.next
         print("None")
 
+    def displayRecursivo(self, nodo):
+        if nodo is None:
+            print("None")
+            return
+        print(nodo.data, end="->")
+        self.displayRecursivo(nodo.next)
+
     def eliminarEnPosicion(self, posicion):
         if self.head is None:
             print("La lista está vacía.")
@@ -157,8 +164,7 @@ Lista1.insertarAlFinal(3)
 Lista1.insertarAlFinal(4)
 Lista1.insertarAlFinal(5)
 Lista1.insertarAlFinal(6)
-Lista1.buscarElemento(2)
 Lista1.display()
-
+Lista1.displayRecursivo(Lista1.head)
 
 Lista1.menu()
